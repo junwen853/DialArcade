@@ -1,0 +1,9 @@
+build/
+.hvigor/
+oh_modules/
+.idea/
+local.properties
+*.p12
+*.p7b
+*.cer
+.DS_Store

@@ -1,0 +1,22 @@
+寸游 1.2.0 · 素材与授权
+
+木盒 2048
+
+原作 2048，Gabriele Cirulli，2014。四向移动、合并、计分和随机新块规则根据作者的 MIT 开源版本移植。圆屏界面、木盒棋盘、数字瓷片、弹簧阻尼和单指输入适配为本工程新增。
+上游项目 https://github.com/gabrielecirulli/2048
+参考提交 478b6ec346e3787f589e4af751378d06ded4cbbc
+平台收录 https://poki.com/en/g/2048
+原始 MIT 许可全文位于 entry/src/main/resources/rawfile/licenses/2048-MIT.txt，也随 HAP 和离线 HTML 分发。
+
+原创内容与素材
+
+《灰港行动》为本工程独立制作的离线游戏。港区地图、守卫行为、回合规则、物理碰撞、枪声和交互都随工程分发。此次新增的五子棋、黑白棋、打砖块使用本工程实现的规则、电脑对手或碰撞模拟。游戏封面采用针对圆屏构图的生成素材。地图、水泥与货柜表面、人物与枪械图用于港区场景，木纹与珐琅材质用于棋盘和桌台。手表端和浏览器端复用同一套场景、物理代码与反馈节奏。
+
+本版新增的棋局、打砖块封面与枫木纹理由内置图像生成工具按材质实物摄影风格生成，工程位置为 entry/src/main/resources/base/media/ 下的 cover_gomoku.jpg、cover_reversi.jpg、cover_breakout.jpg、mat_maple.jpg。
+
+封面素材
+
+《木盒 2048》使用内置 image_gen 工具生成，工程内位置为 entry/src/main/resources/base/media/cover_tiles.jpg。
+生成指令全文如下。
+
+Use case: stylized-concept. Square photographic game cover for a handcrafted wooden pocket arcade, viewed as a macro product shot. A warm honey ivory square mahjong-like ceramic tile bearing a single beautifully engraved dark serif numeral “8” in sharp focus slightly above center, a second rose-copper tile “4” behind it and one small ivory tile “2” partly visible. They sit inside a walnut sliding puzzle with a thin satin brass inlay. Low three-quarter angle, tangible beveled edges, realistic studio softbox reflections and surface grain. Muted teal cast in distant shadows, warm ivory highlights. The hero numeral must remain clear when center-cropped round at watch size. Rich deep shadows across the bottom quarter where the app places its own title. Edge-to-edge composition, no other writing, no logo, no watch picture or mockup, no interface, only three labeled tiles. The tactile editorial lighting of a premium vintage mechanical arcade.

@@ -1,0 +1,8 @@
+{
+  "modelVersion": "6.0.0",
+  "name": "dial-arcade",
+  "version": "1.1.0",
+  "description": "寸游 · 原生圆屏物理游戏厅",
+  "dependencies": {},
+  "devDependencies": {}
+}

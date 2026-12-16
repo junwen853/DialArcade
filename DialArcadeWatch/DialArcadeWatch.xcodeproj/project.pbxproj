@@ -1,0 +1,669 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		076032A258C3033D80E46484 /* GameModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 59E5EF8F170898C13E507FBB /* GameModel.swift */; };
+		09CD14FA64262ED3438926A3 /* dock_blue.jpg in Resources */ = {isa = PBXBuildFile; fileRef = D781ED2F43B002BDD63BBCA8 /* dock_blue.jpg */; };
+		1499B34C5A77B8458084F909 /* libunicode.c in Sources */ = {isa = PBXBuildFile; fileRef = 21D9A2C34CEE63F82AA72276 /* libunicode.c */; settings = {COMPILER_FLAGS = "-Wno-shorten-64-to-32 -Wno-sign-conversion -Wno-unused-parameter"; }; };
+		14B847A0AEA6D41C22A7B0A5 /* DialEngine.c in Sources */ = {isa = PBXBuildFile; fileRef = B2370346C15CB149F91A2D55 /* DialEngine.c */; };
+		1BEA0E594FAE5D46D5463650 /* dock_concrete.jpg in Resources */ = {isa = PBXBuildFile; fileRef = A0779169B5C09FFA12685B1C /* dock_concrete.jpg */; };
+		2046B6A34A2B8BEAFF8AC9D8 /* 素材与授权.txt in Resources */ = {isa = PBXBuildFile; fileRef = AB1D475177D18B3C8D8084E1 /* 素材与授权.txt */; };
+		234D3DFB8049AC47B34390D3 /* mat_turf.jpg in Resources */ = {isa = PBXBuildFile; fileRef = CE3F999710486758CEE64B94 /* mat_turf.jpg */; };
+		238BD6602C626B511A56DFB4 /* LICENSE in Resources */ = {isa = PBXBuildFile; fileRef = B49BCDD4EAD868996E0A2057 /* LICENSE */; };
+		2AC195CBBA68953F31260B20 /* sfx in Resources */ = {isa = PBXBuildFile; fileRef = DDD60DA0029B714B54939986 /* sfx */; };
+		3100EE1F609D619D408CEF48 /* NativeCoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FBBB5541B3C66E7221078510 /* NativeCoreTests.swift */; };
+		328F34A124BE4BC98B287524 /* DialArcadeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5CB71B6B14C5532244704809 /* DialArcadeApp.swift */; };
+		47D916D0CA678B542773FC5A /* quickjs.c in Sources */ = {isa = PBXBuildFile; fileRef = 665EEDCD6B8F4D2DA1370160 /* quickjs.c */; settings = {COMPILER_FLAGS = "-Wno-shorten-64-to-32 -Wno-sign-conversion -Wno-unused-parameter"; }; };
+		50C4149D17CAE9324A84ADF8 /* WatchFeedback.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64F432B3420ECF17986C9020 /* WatchFeedback.swift */; };
+		581A9BE7FC6C2CB6A163BE7C /* libregexp.c in Sources */ = {isa = PBXBuildFile; fileRef = 0EB1BCFF2CA2589C258B9123 /* libregexp.c */; settings = {COMPILER_FLAGS = "-Wno-shorten-64-to-32 -Wno-sign-conversion -Wno-unused-parameter"; }; };
+		637A4F640E87D8FF4D4B86B9 /* mat_maple.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 23D7159D6149DEA148F35879 /* mat_maple.jpg */; };
+		642FE667723E679686107608 /* GameCore.js in Resources */ = {isa = PBXBuildFile; fileRef = 23B5FC463449A76CF8E90B98 /* GameCore.js */; };
+		80BC5513E6F73374CF847221 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D1A70EBFDC6B40B73E46BDE /* RootView.swift */; };
+		85F6364984179B9C2EA422A2 /* CanvasRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5085A10800672DE339D4CC33 /* CanvasRenderer.swift */; };
+		8E39604BA6B3CBEC8809F3D7 /* 2048-MIT.txt in Resources */ = {isa = PBXBuildFile; fileRef = 5799E848FD482BF8CC903DE6 /* 2048-MIT.txt */; };
+		9951F0CE10CB5E7A7416E799 /* harbor_guard.png in Resources */ = {isa = PBXBuildFile; fileRef = 830BA041A4D6ECF34919FA0C /* harbor_guard.png */; };
+		999D8A112948BA9BCD181DDC /* mat_felt.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 42CDD50431F5D31B31D58D31 /* mat_felt.jpg */; };
+		A73F5F3B5F784990EF0BAB49 /* GameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F88F3E641803A15529748AAC /* GameView.swift */; };
+		A7A48289806A554E5BA47728 /* GameCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 172219BF7BFBDF5EC26712F0 /* GameCatalog.swift */; };
+		AAFFDEAE873E9B405D818EEA /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FB3AAC1CF6E5E01322126E56 /* Assets.xcassets */; };
+		ADD213B0FA462156367CD7E4 /* WatchFlowTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5A5B007ED8488F9BA5058B1 /* WatchFlowTests.swift */; };
+		B86CA52FBF6A730DE1E49E53 /* dock_rust.jpg in Resources */ = {isa = PBXBuildFile; fileRef = EEB8E0D1570B151A356BE6C9 /* dock_rust.jpg */; };
+		C139BF902420119ECDD09CEC /* harbor_gun.png in Resources */ = {isa = PBXBuildFile; fileRef = D43DA89D183DE9EE4391E859 /* harbor_gun.png */; };
+		C31057D2347F69BD10E92D92 /* dtoa.c in Sources */ = {isa = PBXBuildFile; fileRef = 955905FC23C449DDB6D6BCE5 /* dtoa.c */; settings = {COMPILER_FLAGS = "-Wno-shorten-64-to-32 -Wno-sign-conversion -Wno-unused-parameter"; }; };
+		E3BDEA613CCB3CA7622A3434 /* mat_night.jpg in Resources */ = {isa = PBXBuildFile; fileRef = F9F8ED8D603B27582D07EC5F /* mat_night.jpg */; };
+		EFDB71EE3BA7C0D99E05F144 /* mat_metal.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 984A0495ED8717EF243DF12B /* mat_metal.jpg */; };
+		F2607E8497C3825CCF2A29E6 /* mat_walnut.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 11770DE2CE26F28533719165 /* mat_walnut.jpg */; };
+		F65CC7D7CC020A456F92680D /* mat_enamel.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 1C7095C4F087FDD9A041302E /* mat_enamel.jpg */; };
+		FD103D01A1E4F61D4FC45267 /* cutils.c in Sources */ = {isa = PBXBuildFile; fileRef = 35F6E8D081856A6D3D2580CF /* cutils.c */; settings = {COMPILER_FLAGS = "-Wno-shorten-64-to-32 -Wno-sign-conversion -Wno-unused-parameter"; }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		2A75B349934B6590EF977F40 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 93110727562A73E8F1B0D7D5 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2C55924BF058BE34D4AEFFD7;
+			remoteInfo = DialArcadeWatch;
+		};
+		EF737137E0023C09C473792F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 93110727562A73E8F1B0D7D5 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2C55924BF058BE34D4AEFFD7;
+			remoteInfo = DialArcadeWatch;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		03DC87D298D1F18E52B3866F /* DialEngine.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = DialEngine.h; sourceTree = "<group>"; };
+		05F037A1F3043BFC2B97453D /* DialArcadeWatchUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DialArcadeWatchUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		0EB1BCFF2CA2589C258B9123 /* libregexp.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = libregexp.c; sourceTree = "<group>"; };
+		11770DE2CE26F28533719165 /* mat_walnut.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = mat_walnut.jpg; sourceTree = "<group>"; };
+		172219BF7BFBDF5EC26712F0 /* GameCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameCatalog.swift; sourceTree = "<group>"; };
+		1C7095C4F087FDD9A041302E /* mat_enamel.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = mat_enamel.jpg; sourceTree = "<group>"; };
+		21D9A2C34CEE63F82AA72276 /* libunicode.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = libunicode.c; sourceTree = "<group>"; };
+		23B5FC463449A76CF8E90B98 /* GameCore.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = GameCore.js; sourceTree = "<group>"; };
+		23D7159D6149DEA148F35879 /* mat_maple.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = mat_maple.jpg; sourceTree = "<group>"; };
+		35F6E8D081856A6D3D2580CF /* cutils.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = cutils.c; sourceTree = "<group>"; };
+		42CDD50431F5D31B31D58D31 /* mat_felt.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = mat_felt.jpg; sourceTree = "<group>"; };
+		5085A10800672DE339D4CC33 /* CanvasRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CanvasRenderer.swift; sourceTree = "<group>"; };
+		5799E848FD482BF8CC903DE6 /* 2048-MIT.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "2048-MIT.txt"; sourceTree = "<group>"; };
+		59E5EF8F170898C13E507FBB /* GameModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameModel.swift; sourceTree = "<group>"; };
+		5CB71B6B14C5532244704809 /* DialArcadeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DialArcadeApp.swift; sourceTree = "<group>"; };
+		64F432B3420ECF17986C9020 /* WatchFeedback.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchFeedback.swift; sourceTree = "<group>"; };
+		665EEDCD6B8F4D2DA1370160 /* quickjs.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = quickjs.c; sourceTree = "<group>"; };
+		7A4342C8C5ABE5990459AF50 /* DialArcadeWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DialArcadeWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		830BA041A4D6ECF34919FA0C /* harbor_guard.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = harbor_guard.png; sourceTree = "<group>"; };
+		8D1A70EBFDC6B40B73E46BDE /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		955905FC23C449DDB6D6BCE5 /* dtoa.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = dtoa.c; sourceTree = "<group>"; };
+		984A0495ED8717EF243DF12B /* mat_metal.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = mat_metal.jpg; sourceTree = "<group>"; };
+		A0779169B5C09FFA12685B1C /* dock_concrete.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = dock_concrete.jpg; sourceTree = "<group>"; };
+		AB1D475177D18B3C8D8084E1 /* 素材与授权.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "素材与授权.txt"; sourceTree = "<group>"; };
+		B2370346C15CB149F91A2D55 /* DialEngine.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = DialEngine.c; sourceTree = "<group>"; };
+		B49BCDD4EAD868996E0A2057 /* LICENSE */ = {isa = PBXFileReference; path = LICENSE; sourceTree = "<group>"; };
+		B5A5B007ED8488F9BA5058B1 /* WatchFlowTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchFlowTests.swift; sourceTree = "<group>"; };
+		CE3F999710486758CEE64B94 /* mat_turf.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = mat_turf.jpg; sourceTree = "<group>"; };
+		D43DA89D183DE9EE4391E859 /* harbor_gun.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = harbor_gun.png; sourceTree = "<group>"; };
+		D781ED2F43B002BDD63BBCA8 /* dock_blue.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = dock_blue.jpg; sourceTree = "<group>"; };
+		DDD60DA0029B714B54939986 /* sfx */ = {isa = PBXFileReference; lastKnownFileType = folder; name = sfx; path = DialArcade/Resources/sfx; sourceTree = SOURCE_ROOT; };
+		E6B627EAFA7CA7E6481DED98 /* DialArcadeWatchTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DialArcadeWatchTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		EEB8E0D1570B151A356BE6C9 /* dock_rust.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = dock_rust.jpg; sourceTree = "<group>"; };
+		F88F3E641803A15529748AAC /* GameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameView.swift; sourceTree = "<group>"; };
+		F9F8ED8D603B27582D07EC5F /* mat_night.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = mat_night.jpg; sourceTree = "<group>"; };
+		FB3AAC1CF6E5E01322126E56 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		FBBB5541B3C66E7221078510 /* NativeCoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NativeCoreTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		00FDB0CB581B81D7EF5D0E27 /* QuickJS */ = {
+			isa = PBXGroup;
+			children = (
+				35F6E8D081856A6D3D2580CF /* cutils.c */,
+				955905FC23C449DDB6D6BCE5 /* dtoa.c */,
+				0EB1BCFF2CA2589C258B9123 /* libregexp.c */,
+				21D9A2C34CEE63F82AA72276 /* libunicode.c */,
+				B49BCDD4EAD868996E0A2057 /* LICENSE */,
+				665EEDCD6B8F4D2DA1370160 /* quickjs.c */,
+			);
+			name = QuickJS;
+			path = Vendor/QuickJS;
+			sourceTree = "<group>";
+		};
+		12CB68879C6220CD13563402 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				7A4342C8C5ABE5990459AF50 /* DialArcadeWatch.app */,
+				E6B627EAFA7CA7E6481DED98 /* DialArcadeWatchTests.xctest */,
+				05F037A1F3043BFC2B97453D /* DialArcadeWatchUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		12DC0F8614B5C3064741BF6C /* Engine */ = {
+			isa = PBXGroup;
+			children = (
+				B2370346C15CB149F91A2D55 /* DialEngine.c */,
+				03DC87D298D1F18E52B3866F /* DialEngine.h */,
+			);
+			path = Engine;
+			sourceTree = "<group>";
+		};
+		1B95DDB58DFEB2009C1943C7 = {
+			isa = PBXGroup;
+			children = (
+				DDD60DA0029B714B54939986 /* sfx */,
+				F6EACAA6AC9845C67AF630EB /* DialArcade */,
+				00FDB0CB581B81D7EF5D0E27 /* QuickJS */,
+				F45EE284258477F7C6AC1848 /* Resources */,
+				6AC6CCB79400D5828ED99C32 /* Tests */,
+				2C7CC8AB6D8C5F508FA7C590 /* UITests */,
+				12CB68879C6220CD13563402 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		2C7CC8AB6D8C5F508FA7C590 /* UITests */ = {
+			isa = PBXGroup;
+			children = (
+				B5A5B007ED8488F9BA5058B1 /* WatchFlowTests.swift */,
+			);
+			path = UITests;
+			sourceTree = "<group>";
+		};
+		6AC6CCB79400D5828ED99C32 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				FBBB5541B3C66E7221078510 /* NativeCoreTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		F45EE284258477F7C6AC1848 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				5799E848FD482BF8CC903DE6 /* 2048-MIT.txt */,
+				AB1D475177D18B3C8D8084E1 /* 素材与授权.txt */,
+				D781ED2F43B002BDD63BBCA8 /* dock_blue.jpg */,
+				A0779169B5C09FFA12685B1C /* dock_concrete.jpg */,
+				EEB8E0D1570B151A356BE6C9 /* dock_rust.jpg */,
+				23B5FC463449A76CF8E90B98 /* GameCore.js */,
+				830BA041A4D6ECF34919FA0C /* harbor_guard.png */,
+				D43DA89D183DE9EE4391E859 /* harbor_gun.png */,
+				1C7095C4F087FDD9A041302E /* mat_enamel.jpg */,
+				42CDD50431F5D31B31D58D31 /* mat_felt.jpg */,
+				23D7159D6149DEA148F35879 /* mat_maple.jpg */,
+				984A0495ED8717EF243DF12B /* mat_metal.jpg */,
+				F9F8ED8D603B27582D07EC5F /* mat_night.jpg */,
+				CE3F999710486758CEE64B94 /* mat_turf.jpg */,
+				11770DE2CE26F28533719165 /* mat_walnut.jpg */,
+			);
+			name = Resources;
+			path = DialArcade/Resources;
+			sourceTree = "<group>";
+		};
+		F6EACAA6AC9845C67AF630EB /* DialArcade */ = {
+			isa = PBXGroup;
+			children = (
+				FB3AAC1CF6E5E01322126E56 /* Assets.xcassets */,
+				5085A10800672DE339D4CC33 /* CanvasRenderer.swift */,
+				5CB71B6B14C5532244704809 /* DialArcadeApp.swift */,
+				172219BF7BFBDF5EC26712F0 /* GameCatalog.swift */,
+				59E5EF8F170898C13E507FBB /* GameModel.swift */,
+				F88F3E641803A15529748AAC /* GameView.swift */,
+				8D1A70EBFDC6B40B73E46BDE /* RootView.swift */,
+				64F432B3420ECF17986C9020 /* WatchFeedback.swift */,
+				12DC0F8614B5C3064741BF6C /* Engine */,
+			);
+			path = DialArcade;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		18CA606E4B573474F0352730 /* DialArcadeWatchUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A99A4E945F16CF3AB2A89752 /* Build configuration list for PBXNativeTarget "DialArcadeWatchUITests" */;
+			buildPhases = (
+				11C4953073F56B91180BA654 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				080612A010F7B00DC068D349 /* PBXTargetDependency */,
+			);
+			name = DialArcadeWatchUITests;
+			packageProductDependencies = (
+			);
+			productName = DialArcadeWatchUITests;
+			productReference = 05F037A1F3043BFC2B97453D /* DialArcadeWatchUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		2C55924BF058BE34D4AEFFD7 /* DialArcadeWatch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C928B1FE8CB50DEF6DF9ABB9 /* Build configuration list for PBXNativeTarget "DialArcadeWatch" */;
+			buildPhases = (
+				96204FF381D616084A66D7FD /* Sources */,
+				B9BE794BC9998D2505DF01EC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DialArcadeWatch;
+			packageProductDependencies = (
+			);
+			productName = DialArcadeWatch;
+			productReference = 7A4342C8C5ABE5990459AF50 /* DialArcadeWatch.app */;
+			productType = "com.apple.product-type.application";
+		};
+		E39424311AC7B7CF656FAD79 /* DialArcadeWatchTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 29123873A929CBDD59427DC5 /* Build configuration list for PBXNativeTarget "DialArcadeWatchTests" */;
+			buildPhases = (
+				7DE09358DFB85EBD94DF2BC7 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				98D0E1C044F4C8AE57ABD602 /* PBXTargetDependency */,
+			);
+			name = DialArcadeWatchTests;
+			packageProductDependencies = (
+			);
+			productName = DialArcadeWatchTests;
+			productReference = E6B627EAFA7CA7E6481DED98 /* DialArcadeWatchTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		93110727562A73E8F1B0D7D5 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					18CA606E4B573474F0352730 = {
+						TestTargetID = 2C55924BF058BE34D4AEFFD7;
+					};
+					2C55924BF058BE34D4AEFFD7 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 0AD414A786790B44DB79ED4A /* Build configuration list for PBXProject "DialArcadeWatch" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 1B95DDB58DFEB2009C1943C7;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 12CB68879C6220CD13563402 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				2C55924BF058BE34D4AEFFD7 /* DialArcadeWatch */,
+				E39424311AC7B7CF656FAD79 /* DialArcadeWatchTests */,
+				18CA606E4B573474F0352730 /* DialArcadeWatchUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B9BE794BC9998D2505DF01EC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8E39604BA6B3CBEC8809F3D7 /* 2048-MIT.txt in Resources */,
+				AAFFDEAE873E9B405D818EEA /* Assets.xcassets in Resources */,
+				642FE667723E679686107608 /* GameCore.js in Resources */,
+				238BD6602C626B511A56DFB4 /* LICENSE in Resources */,
+				09CD14FA64262ED3438926A3 /* dock_blue.jpg in Resources */,
+				1BEA0E594FAE5D46D5463650 /* dock_concrete.jpg in Resources */,
+				B86CA52FBF6A730DE1E49E53 /* dock_rust.jpg in Resources */,
+				9951F0CE10CB5E7A7416E799 /* harbor_guard.png in Resources */,
+				C139BF902420119ECDD09CEC /* harbor_gun.png in Resources */,
+				F65CC7D7CC020A456F92680D /* mat_enamel.jpg in Resources */,
+				999D8A112948BA9BCD181DDC /* mat_felt.jpg in Resources */,
+				637A4F640E87D8FF4D4B86B9 /* mat_maple.jpg in Resources */,
+				EFDB71EE3BA7C0D99E05F144 /* mat_metal.jpg in Resources */,
+				E3BDEA613CCB3CA7622A3434 /* mat_night.jpg in Resources */,
+				234D3DFB8049AC47B34390D3 /* mat_turf.jpg in Resources */,
+				F2607E8497C3825CCF2A29E6 /* mat_walnut.jpg in Resources */,
+				2AC195CBBA68953F31260B20 /* sfx in Resources */,
+				2046B6A34A2B8BEAFF8AC9D8 /* 素材与授权.txt in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		11C4953073F56B91180BA654 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				ADD213B0FA462156367CD7E4 /* WatchFlowTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7DE09358DFB85EBD94DF2BC7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3100EE1F609D619D408CEF48 /* NativeCoreTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		96204FF381D616084A66D7FD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				85F6364984179B9C2EA422A2 /* CanvasRenderer.swift in Sources */,
+				328F34A124BE4BC98B287524 /* DialArcadeApp.swift in Sources */,
+				14B847A0AEA6D41C22A7B0A5 /* DialEngine.c in Sources */,
+				A7A48289806A554E5BA47728 /* GameCatalog.swift in Sources */,
+				076032A258C3033D80E46484 /* GameModel.swift in Sources */,
+				A73F5F3B5F784990EF0BAB49 /* GameView.swift in Sources */,
+				80BC5513E6F73374CF847221 /* RootView.swift in Sources */,
+				50C4149D17CAE9324A84ADF8 /* WatchFeedback.swift in Sources */,
+				FD103D01A1E4F61D4FC45267 /* cutils.c in Sources */,
+				C31057D2347F69BD10E92D92 /* dtoa.c in Sources */,
+				581A9BE7FC6C2CB6A163BE7C /* libregexp.c in Sources */,
+				1499B34C5A77B8458084F909 /* libunicode.c in Sources */,
+				47D916D0CA678B542773FC5A /* quickjs.c in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		080612A010F7B00DC068D349 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 2C55924BF058BE34D4AEFFD7 /* DialArcadeWatch */;
+			targetProxy = EF737137E0023C09C473792F /* PBXContainerItemProxy */;
+		};
+		98D0E1C044F4C8AE57ABD602 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 2C55924BF058BE34D4AEFFD7 /* DialArcadeWatch */;
+			targetProxy = 2A75B349934B6590EF977F40 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		5BE62D00D9944943A9D13E31 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1020000;
+				ENABLE_PREVIEWS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"CONFIG_VERSION=\\\"2026-06-04\\\"",
+					_GNU_SOURCE,
+				);
+				HEADER_SEARCH_PATHS = "$(SRCROOT)/Vendor/QuickJS";
+				INFOPLIST_FILE = DialArcade/Info.plist;
+				MARKETING_VERSION = 1.2.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.dialarcade.watch;
+				PRODUCT_NAME = DialArcadeWatch;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = DialArcade/Engine/DialEngine.h;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Release;
+		};
+		737476AE2A2281D3A9C861F2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.dialarcade.watch.uitests;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_TARGET_NAME = DialArcadeWatch;
+			};
+			name = Debug;
+		};
+		82BA12D006B8E7167F0DE97F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.dialarcade.watch.tests;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/DialArcadeWatch.app/DialArcadeWatch";
+			};
+			name = Release;
+		};
+		838D3F3F05645D36049557AF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1020000;
+				ENABLE_PREVIEWS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"CONFIG_VERSION=\\\"2026-06-04\\\"",
+					_GNU_SOURCE,
+				);
+				HEADER_SEARCH_PATHS = "$(SRCROOT)/Vendor/QuickJS";
+				INFOPLIST_FILE = DialArcade/Info.plist;
+				MARKETING_VERSION = 1.2.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.dialarcade.watch;
+				PRODUCT_NAME = DialArcadeWatch;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = DialArcade/Engine/DialEngine.h;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Debug;
+		};
+		8780A52E93D6CB4EAA20FCCB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.dialarcade.watch.tests;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/DialArcadeWatch.app/DialArcadeWatch";
+			};
+			name = Debug;
+		};
+		CD206D17DA41F77BA22DDBB9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_C_LANGUAGE_STANDARD = gnu11;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.0;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		DDC882B5210153E087928351 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.dialarcade.watch.uitests;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_TARGET_NAME = DialArcadeWatch;
+			};
+			name = Release;
+		};
+		DE82618E89D143B8AF21CE3F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_C_LANGUAGE_STANDARD = gnu11;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.0;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0AD414A786790B44DB79ED4A /* Build configuration list for PBXProject "DialArcadeWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CD206D17DA41F77BA22DDBB9 /* Debug */,
+				DE82618E89D143B8AF21CE3F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		29123873A929CBDD59427DC5 /* Build configuration list for PBXNativeTarget "DialArcadeWatchTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8780A52E93D6CB4EAA20FCCB /* Debug */,
+				82BA12D006B8E7167F0DE97F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A99A4E945F16CF3AB2A89752 /* Build configuration list for PBXNativeTarget "DialArcadeWatchUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				737476AE2A2281D3A9C861F2 /* Debug */,
+				DDC882B5210153E087928351 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C928B1FE8CB50DEF6DF9ABB9 /* Build configuration list for PBXNativeTarget "DialArcadeWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				838D3F3F05645D36049557AF /* Debug */,
+				5BE62D00D9944943A9D13E31 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 93110727562A73E8F1B0D7D5 /* Project object */;
+}
